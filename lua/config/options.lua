@@ -4,3 +4,6 @@
 
 -- Vertical guide at column 80
 vim.opt.colorcolumn = "80"
+
+-- PHP: use intelephense (runs on Node) instead of phpactor (needs php installed)
+vim.g.lazyvim_php_lsp = "intelephense"
